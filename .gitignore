@@ -1,0 +1,6 @@
+# Generated files
+.flutter-plugins
+.flutter-plugins-dependencies
+.dart_tool/
+build/
+*.g.dart
